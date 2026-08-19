@@ -1,7 +1,7 @@
 {
   "name": "yamna-portfolio-website",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "description": "Professional Portfolio Website for Yamna - Content Creator & Freelancer",
   "author": "Yamna",
   "email": "Yamnajahanzaib@gmail.com",
