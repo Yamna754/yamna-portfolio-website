@@ -1,0 +1,195 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #f97316;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ea580c;
+}
+
+/* Global Styles */
+* {
+  @apply scroll-smooth;
+}
+
+body {
+  @apply bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900;
+  @apply text-white;
+  @apply font-sans;
+}
+
+/* Selection Color */
+::selection {
+  @apply bg-orange-500 text-white;
+}
+
+::-moz-selection {
+  @apply bg-orange-500 text-white;
+}
+
+/* Links */
+a {
+  @apply transition-colors duration-300;
+}
+
+a:hover {
+  @apply text-orange-500;
+}
+
+/* Buttons */
+button {
+  @apply transition-all duration-300;
+}
+
+button:active {
+  @apply transform scale-95;
+}
+
+/* Forms */
+input,
+textarea,
+select {
+  @apply transition-all duration-300;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  @apply ring-2 ring-orange-500;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.animate-slideInUp {
+  animation: slideInUp 0.5s ease-out;
+}
+
+.animate-slideInDown {
+  animation: slideInDown 0.5s ease-out;
+}
+
+.animate-slideInLeft {
+  animation: slideInLeft 0.5s ease-out;
+}
+
+.animate-slideInRight {
+  animation: slideInRight 0.5s ease-out;
+}
+
+/* Gradient Text */
+.bg-gradient-text {
+  @apply bg-gradient-to-r from-orange-500 to-blue-500 bg-clip-text text-transparent;
+}
+
+/* Custom Classes */
+.glass-morphism {
+  @apply backdrop-blur-md bg-slate-900/80 border border-orange-500/20;
+}
+
+.card-gradient {
+  @apply bg-gradient-to-br from-slate-800/50 to-slate-700/30 border border-orange-500/30 rounded-2xl p-8;
+}
+
+.smooth-transition {
+  @apply transition-all duration-300 ease-out;
+}
+
+/* Responsive Text */
+@media (max-width: 768px) {
+  body {
+    @apply text-base;
+  }
+
+  h1 {
+    @apply text-3xl;
+  }
+
+  h2 {
+    @apply text-2xl;
+  }
+
+  h3 {
+    @apply text-xl;
+  }
+}
+
+/* Print Styles */
+@media print {
+  body {
+    @apply bg-white text-black;
+  }
+
+  a {
+    @apply text-blue-600 underline;
+  }
+}
