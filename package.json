@@ -5,7 +5,6 @@
   "description": "Professional Portfolio Website for Yamna - Content Creator & Freelancer",
   "author": "Yamna",
   "email": "Yamnajahanzaib@gmail.com",
-  "homepage": "https://yamna-portfolio.com",
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
